@@ -334,15 +334,14 @@ function GetChrono()
         strToday += " - <b>Chrome version</b> is " + objMatch[1] + "<br />"
     }
 
-    strToday += GetEventDays(objNow, "New Years Day", "is", 2027, 1, 1)
-    strToday += " - " + GetEventDays(objNow, "Martin Luther King Jr. Day", "is", 2027, 1, 18)
+    strToday += GetEventDays(objNow, "Martin Luther King Jr. Day", "is", 2027, 1, 18)
     strToday += " - " + GetEventDays(objNow, "Paul's Birthday", "is", 2027, 2, 9)
     strToday += " - " + GetEventDays(objNow, "Valentine's Day", "is", 2027, 2, 14)
     strToday += " - " + GetEventDays(objNow, "Presidents' Day", "is", 2027, 2, 15)
     strToday += " - " + GetEventDays(objNow, "Daylight Saving Time", "starts", 2027, 3, 14)
+    strToday += " - " + GetEventDays(objNow, "St. Patrick's Day", "is", 2027, 3, 17)
 
 /*
-    strToday += " - " + GetEventDays(objNow, "St. Patrick's Day", "is", 2027, 3, 17)
     strToday += " - " + GetEventDays(objNow, "Spring Equinox", "is", 2027, 3, 20)
     strToday += " - " + GetEventDays(objNow, "Easter Day", "is", 2027, 3, 28)
     strToday += " - " + GetEventDays(objNow, "Earth Day", "is", 2027, 4, 22)
@@ -361,6 +360,7 @@ function GetChrono()
     strToday += " - " + GetEventDays(objNow, "Thanksgiving Day", "is", 2027, 11, 25)
     strToday += " - " + GetEventDays(objNow, "Winter Solstice", "is", 2027, 12, 21)
     strToday += " - " + GetEventDays(objNow, "Christmas Day", "is", 2027, 12, 25)
+    strToday += " - " + GetEventDays(objNow, "New Years Day", "is", 2028, 1, 1)
 */
 
     return strToday
